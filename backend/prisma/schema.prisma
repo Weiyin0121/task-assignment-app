@@ -1,0 +1,59 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+model Developer {
+  id       Int              @id @default(autoincrement())
+  name     String
+  skills   DeveloperSkill[]
+  tasks    Task[]
+}
+
+model Skill {
+  id          Int              @id @default(autoincrement())
+  name        String           @unique
+  developers  DeveloperSkill[]
+  tasks       TaskSkill[]
+}
+
+model DeveloperSkill {
+  developerId Int
+  skillId     Int
+
+  developer Developer @relation(fields: [developerId], references: [id], onDelete: Cascade)
+  skill     Skill     @relation(fields: [skillId], references: [id], onDelete: Cascade)
+
+  @@id([developerId, skillId])
+}
+
+model Task {
+  id             Int        @id @default(autoincrement())
+  title          String
+  status         String     @default("To-do")
+
+  developerId    Int?
+  developer      Developer? @relation(fields: [developerId], references: [id], onDelete: SetNull)
+
+  parentTaskId   Int?
+  parentTask     Task?      @relation("TaskHierarchy", fields: [parentTaskId], references: [id], onDelete: Cascade)
+  subtasks       Task[]     @relation("TaskHierarchy")
+
+  skills         TaskSkill[]
+
+  createdAt      DateTime   @default(now())
+  updatedAt      DateTime   @updatedAt
+}
+
+model TaskSkill {
+  taskId  Int
+  skillId Int
+
+  task  Task  @relation(fields: [taskId], references: [id], onDelete: Cascade)
+  skill Skill @relation(fields: [skillId], references: [id], onDelete: Cascade)
+
+  @@id([taskId, skillId])
+}

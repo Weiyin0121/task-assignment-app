@@ -1,0 +1,299 @@
+.task-page {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 40px 24px;
+}
+
+.task-page-header {
+  margin-bottom: 30px;
+}
+
+.task-page-header h1 {
+  margin: 0;
+  font-size: 32px;
+  font-weight: 700;
+}
+
+.task-page-header p {
+  margin-top: 8px;
+  color: #6b7280;
+}
+
+/* Main task card */
+
+.task-card {
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 22px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+}
+
+.task-card:hover {
+  box-shadow: 0 5px 14px rgba(0, 0, 0, 0.07);
+}
+
+.task-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+.task-title {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 600;
+  color: #111827;
+  text-align: left;
+}
+
+/* Status */
+
+.status-badge {
+  display: inline-block;
+  padding: 5px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.status-pending {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.status-progress {
+  background: #dbeafe;
+  color: #1e40af;
+}
+
+.status-done {
+  background: #dcfce7;
+  color: #166534;
+}
+
+/* Information */
+
+.task-info {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  margin-top: 18px;
+  color: #4b5563;
+  font-size: 14px;
+}
+
+.info-label {
+  font-weight: 600;
+  color: #374151;
+}
+
+/* Skill badges */
+
+.skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 6px;
+}
+
+.skill-badge {
+  background: #eef2ff;
+  color: #4338ca;
+  padding: 4px 9px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+/* Controls */
+
+.task-controls {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.task-controls select {
+  padding: 8px 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 7px;
+  background: white;
+  color: #374151;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.task-controls select:focus {
+  outline: none;
+  border-color: #6366f1;
+  box-shadow: 0 0 0 2px rgba(99, 102, 241, 0.15);
+}
+
+/* Subtasks */
+
+.subtasks {
+  margin-top: 24px;
+  padding-left: 20px;
+  border-left: 3px solid #e5e7eb;
+}
+
+.subtasks-title {
+  margin: 0 0 12px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #6b7280;
+  text-align: left;
+}
+
+.subtask-card {
+  background: #f9fafb;
+  border: 1px solid #e5e7eb;
+  border-radius: 9px;
+  padding: 16px;
+  margin-bottom: 12px;
+}
+
+.subtask-card .task-title {
+  font-size: 16px;
+}
+
+/* Empty / loading */
+
+.loading {
+  text-align: center;
+  padding: 60px;
+  color: #6b7280;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 60px;
+  background: white;
+  border: 1px dashed #d1d5db;
+  border-radius: 12px;
+  color: #6b7280;
+}
+
+/* Responsive */
+
+@media (max-width: 700px) {
+  .task-page {
+    padding: 24px 16px;
+  }
+
+  .task-header {
+    flex-direction: column;
+  }
+
+  .task-info {
+    flex-direction: column;
+    gap: 12px;
+    text-align: left;
+  }
+
+  .task-controls {
+    flex-direction: column;
+  }
+
+  .task-controls select {
+    width: 100%;
+  }
+}
+
+.task-page {
+  width: 100%;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 30px 20px;
+  box-sizing: border-box;
+}
+
+.task-page h1 {
+  margin-bottom: 25px;
+}
+
+.task-card {
+  margin-bottom: 20px;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  background: white;
+  box-sizing: border-box;
+}
+
+.task-card h2 {
+  margin-top: 0;
+  margin-bottom: 12px;
+}
+
+.task-info {
+  margin: 8px 0;
+  line-height: 1.5;
+}
+
+.task-controls {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+  flex-wrap: wrap;
+}
+
+.task-controls select {
+  padding: 8px 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  background: white;
+  font-size: 14px;
+}
+
+.subtasks {
+  margin-top: 20px;
+  margin-left: 20px;
+  padding-left: 15px;
+  border-left: 3px solid #e5e7eb;
+}
+
+.subtasks-title {
+  font-size: 16px;
+  margin-bottom: 12px;
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .task-page {
+    padding: 20px 12px;
+  }
+
+  .task-card {
+    padding: 15px;
+    margin-bottom: 15px;
+  }
+
+  .task-card h2 {
+    font-size: 18px;
+  }
+
+  .task-controls {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .task-controls select {
+    width: 100%;
+    min-height: 40px;
+    font-size: 15px;
+  }
+
+  .subtasks {
+    margin-left: 5px;
+    padding-left: 10px;
+  }
+
+  .subtasks .task-card {
+    padding: 12px;
+  }
+}

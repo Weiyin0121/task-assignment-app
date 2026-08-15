@@ -1,0 +1,162 @@
+.create-task-page {
+  width: 100%;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 30px 20px;
+  box-sizing: border-box;
+}
+
+.create-task-page h1 {
+  margin-bottom: 25px;
+}
+
+.create-task-card {
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 25px;
+  box-sizing: border-box;
+}
+
+.form-group {
+  margin-bottom: 25px;
+}
+
+.form-label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.task-title-input {
+  width: 100%;
+  min-height: 100px;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-family: inherit;
+  font-size: 15px;
+  resize: vertical;
+  box-sizing: border-box;
+}
+
+.task-title-input:focus {
+  outline: none;
+  border-color: #555;
+}
+
+.skills-section {
+  margin-top: 20px;
+}
+
+.skills-title {
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.skills-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.skill-option {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 12px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  cursor: pointer;
+  background: #fafafa;
+}
+
+.skill-option:hover {
+  background: #f0f0f0;
+}
+
+.skill-option input {
+  cursor: pointer;
+}
+
+.subtask-section {
+  margin-top: 25px;
+  padding-top: 20px;
+  border-top: 1px solid #eee;
+}
+
+.subtask-section-title {
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.add-subtask-button {
+  padding: 9px 14px;
+  border: 1px solid #555;
+  border-radius: 6px;
+  background: white;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.add-subtask-button:hover {
+  background: #f5f5f5;
+}
+
+.create-task-button {
+  width: 100%;
+  margin-top: 25px;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 6px;
+  background: #222;
+  color: white;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.create-task-button:hover {
+  background: #444;
+}
+
+.message {
+  margin-top: 15px;
+  padding: 10px 12px;
+  border-radius: 6px;
+  background: #f5f5f5;
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .create-task-page {
+    padding: 20px 12px;
+  }
+
+  .create-task-card {
+    padding: 18px;
+  }
+
+  .create-task-page h1 {
+    font-size: 24px;
+  }
+
+  .skills-list {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .skill-option {
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .add-subtask-button {
+    width: 100%;
+    padding: 11px;
+  }
+
+  .create-task-button {
+    padding: 13px;
+  }
+}
