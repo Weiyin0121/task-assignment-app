@@ -251,7 +251,9 @@ export default function TaskListPage() {
       await loadData();
     } catch (error) {
       alert(
-        "Failed to update task status"
+        error instanceof Error
+          ? error.message
+          : "Failed to update task status"
       );
     }
   }

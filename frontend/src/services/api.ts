@@ -70,8 +70,13 @@ export async function updateTaskStatus(
     }),
   });
 
+  const data = await response.json();
+
   if (!response.ok) {
-    throw new Error("Failed to update task");
+    throw new Error(
+      data.message ||
+      "Failed to update task status"
+    );
   }
 
   return response.json();
